@@ -1,0 +1,119 @@
+############################
+# R / RStudio Files
+############################
+
+# R session history
+.Rhistory
+.Rapp.history
+
+# RStudio user-specific files
+.Rproj.user/
+*.Rproj.user
+
+# RStudio project files (optional — keep if you want them in repo)
+# *.Rproj
+
+# R workspace files (should not be committed)
+.RData
+.Ruserdata
+
+# RStudio internal files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+############################
+# R Markdown / Quarto
+############################
+
+# Rendered markdown/html/pdf outputs
+*.html
+*.pdf
+*.docx
+*_cache/
+*_files/
+
+# knitr caches
+cache/
+*_cache/
+*.utf8.md
+*.knit.md
+
+# Quarto cache
+.quarto/
+.qmd-cache/
+
+############################
+# renv / packrat
+############################
+
+# renv: keep renv.lock, ignore library
+renv/library/
+renv/staging/
+
+# packrat (if using older packrat)
+packrat/lib*/
+packrat/src/
+packrat/packrat.lock
+packrat/options/
+
+############################
+# Compiled / temporary files
+############################
+
+# Compiled object files
+*.o
+*.so
+*.dll
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.DS_Store
+
+# log files
+*.log
+
+############################
+# Python (if using reticulate)
+############################
+
+__pycache__/
+*.pyc
+.python_history
+venv/
+env/
+
+############################
+# Data files (optional)
+############################
+
+# Uncomment below lines if you want to keep raw datasets out of Git
+# *.csv
+# *.tsv
+# *.xlsx
+# *.sav
+# *.dta
+# *.rds
+# data/
+# data-raw/
+
+############################
+# OS-specific files
+############################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+.trash/
